@@ -8,7 +8,7 @@ templates["classes-list"] = template({"0":function(container,depth0,helpers,part
         return undefined
     };
 
-  return "	<option value=\""
+  return "\t<option value=\""
     + alias4(((helper = (helper = lookupProperty(helpers,"id") || (depth0 != null ? lookupProperty(depth0,"id") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"id","hash":{},"data":data,"loc":{"start":{"line":2,"column":16},"end":{"line":2,"column":22}}}) : helper)))
     + "\">"
     + alias4(((helper = (helper = lookupProperty(helpers,"name") || (depth0 != null ? lookupProperty(depth0,"name") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"name","hash":{},"data":data,"loc":{"start":{"line":2,"column":24},"end":{"line":2,"column":32}}}) : helper)))
@@ -62,7 +62,7 @@ templates["listing"] = template({"0":function(container,depth0,helpers,partials,
         return undefined
     };
 
-  return "				<a href=\"teachers.html#"
+  return "\t\t\t\t<a href=\"teachers.html#"
     + alias2(alias1((depth0 != null ? lookupProperty(depth0,"id") : depth0), depth0))
     + "\">"
     + alias2(alias1((depth0 != null ? lookupProperty(depth0,"name") : depth0), depth0))
@@ -75,7 +75,7 @@ templates["listing"] = template({"0":function(container,depth0,helpers,partials,
         return undefined
     };
 
-  return "\n				"
+  return "\n\t\t\t\t"
     + container.escapeExpression(container.lambda((depth0 != null ? lookupProperty(depth0,"name") : depth0), depth0));
 },"5":function(container,depth0,helpers,partials,data) {
     var stack1, lookupProperty = container.lookupProperty || function(parent, propertyName) {
@@ -102,23 +102,23 @@ templates["listing"] = template({"0":function(container,depth0,helpers,partials,
     + ((stack1 = lookupProperty(helpers,"each").call(alias1,(depth0 != null ? lookupProperty(depth0,"teachers") : depth0),{"name":"each","hash":{},"fn":container.program(1, data, 0, blockParams, depths),"inverse":container.noop,"data":data,"loc":{"start":{"line":1,"column":68},"end":{"line":1,"column":106}}})) != null ? stack1 : "")
     + "\" data-filter-class-id=\""
     + alias4(((helper = (helper = lookupProperty(helpers,"courseId") || (depth0 != null ? lookupProperty(depth0,"courseId") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"courseId","hash":{},"data":data,"loc":{"start":{"line":1,"column":130},"end":{"line":1,"column":142}}}) : helper)))
-    + "\">\n	<time>\n		<span class=\"dayofweek\">"
+    + "\">\n\t<time>\n\t\t<span class=\"dayofweek\">"
     + alias4(((helper = (helper = lookupProperty(helpers,"dayofweek") || (depth0 != null ? lookupProperty(depth0,"dayofweek") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"dayofweek","hash":{},"data":data,"loc":{"start":{"line":3,"column":26},"end":{"line":3,"column":39}}}) : helper)))
-    + "</span>\n		<span class=\"monthday\">"
+    + "</span>\n\t\t<span class=\"monthday\">"
     + alias4(((helper = (helper = lookupProperty(helpers,"month") || (depth0 != null ? lookupProperty(depth0,"month") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"month","hash":{},"data":data,"loc":{"start":{"line":4,"column":25},"end":{"line":4,"column":34}}}) : helper)))
     + " "
     + alias4(((helper = (helper = lookupProperty(helpers,"daynumber") || (depth0 != null ? lookupProperty(depth0,"daynumber") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"daynumber","hash":{},"data":data,"loc":{"start":{"line":4,"column":35},"end":{"line":4,"column":48}}}) : helper)))
-    + "</span>\n		<span class=\"hours\">"
+    + "</span>\n\t\t<span class=\"hours\">"
     + alias4(((helper = (helper = lookupProperty(helpers,"hours") || (depth0 != null ? lookupProperty(depth0,"hours") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"hours","hash":{},"data":data,"loc":{"start":{"line":5,"column":22},"end":{"line":5,"column":31}}}) : helper)))
-    + "</span>\n	</time>\n	<h1><a href=\"courses.html#"
+    + "</span>\n\t</time>\n\t<h1><a href=\"courses.html#"
     + alias4(((helper = (helper = lookupProperty(helpers,"courseId") || (depth0 != null ? lookupProperty(depth0,"courseId") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"courseId","hash":{},"data":data,"loc":{"start":{"line":7,"column":27},"end":{"line":7,"column":39}}}) : helper)))
     + "\">"
     + alias4(((helper = (helper = lookupProperty(helpers,"courseName") || (depth0 != null ? lookupProperty(depth0,"courseName") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"courseName","hash":{},"data":data,"loc":{"start":{"line":7,"column":41},"end":{"line":7,"column":55}}}) : helper)))
-    + "</a></h1>\n	<p class=\"teacher\"><strong>Teacher:</strong>\n"
+    + "</a></h1>\n\t<p class=\"teacher\"><strong>Teacher:</strong>\n"
     + ((stack1 = lookupProperty(helpers,"each").call(alias1,(depth0 != null ? lookupProperty(depth0,"teachers") : depth0),{"name":"each","hash":{},"fn":container.program(2, data, 0, blockParams, depths),"inverse":container.noop,"data":data,"loc":{"start":{"line":9,"column":2},"end":{"line":13,"column":11}}})) != null ? stack1 : "")
-    + "	 </p>\n	<p class=\"level\"><strong>Level:</strong> "
+    + "\t </p>\n\t<p class=\"level\"><strong>Level:</strong> "
     + alias4(((helper = (helper = lookupProperty(helpers,"level") || (depth0 != null ? lookupProperty(depth0,"level") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"level","hash":{},"data":data,"loc":{"start":{"line":15,"column":42},"end":{"line":15,"column":51}}}) : helper)))
-    + "</p>\n	<p class=\"address\"><strong>At:</strong> "
+    + "</p>\n\t<p class=\"address\"><strong>At:</strong> "
     + alias4(((helper = (helper = lookupProperty(helpers,"address") || (depth0 != null ? lookupProperty(depth0,"address") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"address","hash":{},"data":data,"loc":{"start":{"line":16,"column":41},"end":{"line":16,"column":52}}}) : helper)))
     + "</p>\n</li>\n";
 },"useData":true,"useDepths":true});
@@ -130,7 +130,7 @@ templates["teachers-list"] = template({"0":function(container,depth0,helpers,par
         return undefined
     };
 
-  return "	<option value=\""
+  return "\t<option value=\""
     + alias4(((helper = (helper = lookupProperty(helpers,"id") || (depth0 != null ? lookupProperty(depth0,"id") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"id","hash":{},"data":data,"loc":{"start":{"line":2,"column":16},"end":{"line":2,"column":22}}}) : helper)))
     + "\">"
     + alias4(((helper = (helper = lookupProperty(helpers,"name") || (depth0 != null ? lookupProperty(depth0,"name") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"name","hash":{},"data":data,"loc":{"start":{"line":2,"column":24},"end":{"line":2,"column":32}}}) : helper)))
